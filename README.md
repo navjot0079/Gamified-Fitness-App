@@ -1,4 +1,4 @@
-# Gamified Fitness Tracker (Node.js + EJS)
+# FitQuest (Node.js + EJS)
 
 A simple fitness tracker with gamification: XP, streaks, badges, and leaderboards. Built with Node.js, Express, MongoDB, EJS, and JWT auth.
 
